@@ -1,0 +1,610 @@
+{
+  "presentation": {
+    "title": "Como Criar Apresentações com JSON",
+    "author": "Tutorial Interativo",
+    "authorPosition": "Sistema de Slides Dinâmicos"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Apresentações com JSON",
+      "subtitle": "Guia completo para criar slides dinâmicos",
+      "hook": "Edite JSON, recarregue, pronto!",
+      "author": "Sistema de Template Dinâmico"
+    },
+    {
+      "type": "content",
+      "title": "O que é este sistema?",
+      "subtitle": "Separação de conteúdo e apresentação",
+      "backgroundImage": "https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=1920&q=80",
+      "bullets": [
+        "HTML é o template visual",
+        "JSON contém todo o conteúdo",
+        "Edite apenas o JSON para criar slides",
+        "Sem necessidade de mexer no HTML"
+      ],
+      "hook": "Content is data, presentation is code.",
+      "modal": {
+        "icon": "🎯",
+        "title": "Conceito Principal",
+        "description": "Separar dados da apresentação torna tudo mais simples e reutilizável",
+        "badge": "Arquitetura"
+      }
+    },
+    {
+      "type": "content",
+      "title": "Estrutura Básica do JSON",
+      "subtitle": "O arquivo slides.json",
+      "backgroundImage": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1920&q=80",
+      "bullets": [
+        "presentation: metadados da apresentação",
+        "slides: array com todos os slides",
+        "Cada slide tem um 'type'",
+        "5 tipos diferentes disponíveis"
+      ],
+      "badges": [
+        {"text": "JSON", "class": "badge-language"},
+        {"text": "JavaScript", "class": "badge-framework"}
+      ],
+      "hook": "JSON é a linguagem universal de dados.",
+      "modal": {
+        "icon": "📋",
+        "title": "Estrutura de Dados",
+        "description": "JSON permite estruturar dados de forma hierárquica e legível",
+        "badge": "Fundamentos"
+      }
+    },
+    {
+      "type": "content",
+      "title": "Tipo 1: Cover",
+      "subtitle": "Slide de capa inicial",
+      "backgroundImage": "https://images.unsplash.com/photo-1557804506-669a67965ba0?w=1920&q=80",
+      "bullets": [
+        "type: 'cover'",
+        "title: título principal",
+        "subtitle: subtítulo",
+        "hook: frase de impacto",
+        "author: nome e cargo"
+      ],
+      "badges": [
+        {"text": "Cover", "class": "badge-platform"}
+      ],
+      "hook": "A primeira impressão é a que fica.",
+      "modal": {
+        "icon": "🎬",
+        "title": "Slide de Abertura",
+        "description": "O slide de capa define o tom da apresentação e apresenta o tema principal",
+        "badge": "Comunicação"
+      }
+    },
+    {
+      "type": "content",
+      "title": "Tipo 2: Content",
+      "subtitle": "Slide de conteúdo padrão",
+      "backgroundImage": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1920&q=80",
+      "bullets": [
+        "type: 'content'",
+        "year ou yearRange: período",
+        "title, subtitle: textos principais",
+        "bullets: lista de tópicos",
+        "backgroundImage: imagem de fundo",
+        "badges: tecnologias ou tags",
+        "insightBox: caixa de insights",
+        "modal: info do canivete suíço"
+      ],
+      "badges": [
+        {"text": "Content", "class": "badge-framework"},
+        {"text": "Flexível", "class": "badge-tool"}
+      ],
+      "hook": "O tipo mais versátil, com várias opções.",
+      "modal": {
+        "icon": "📝",
+        "title": "Slides de Conteúdo",
+        "description": "Suporta textos, imagens, badges, listas, insights e modais informativos",
+        "badge": "Versátil"
+      }
+    },
+    {
+      "type": "content",
+      "year": "2024",
+      "title": "Exemplo com Ano",
+      "subtitle": "Usando a propriedade 'year'",
+      "backgroundImage": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=1920&q=80",
+      "bullets": [
+        "Use 'year' para um ano específico",
+        "Aparece como badge verde",
+        "Útil para timelines"
+      ],
+      "hook": "Marcar o tempo ajuda a contar histórias.",
+      "modal": {
+        "icon": "📅",
+        "title": "Marcação Temporal",
+        "description": "Anos ajudam a contextualizar eventos em uma linha do tempo",
+        "badge": "Timeline"
+      }
+    },
+    {
+      "type": "content",
+      "yearRange": {"start": "2020", "end": "2024"},
+      "title": "Exemplo com Range",
+      "subtitle": "Usando 'yearRange'",
+      "backgroundImage": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=1920&q=80",
+      "bullets": [
+        "yearRange: {start, end}",
+        "Mostra intervalo com seta",
+        "Ideal para períodos longos"
+      ],
+      "hook": "Intervalos mostram evolução no tempo.",
+      "modal": {
+        "icon": "⏳",
+        "title": "Períodos de Tempo",
+        "description": "Use ranges para mostrar fases ou eras completas",
+        "badge": "Duração"
+      }
+    },
+    {
+      "type": "content",
+      "title": "Badges Tecnológicos",
+      "subtitle": "Destaque para tecnologias",
+      "backgroundImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1920&q=80",
+      "bullets": [
+        "badge-language: linguagens",
+        "badge-framework: frameworks",
+        "badge-tool: ferramentas",
+        "badge-hardware: hardware",
+        "badge-database: bancos de dados",
+        "badge-platform: plataformas",
+        "badge-legacy: tech antiga"
+      ],
+      "badges": [
+        {"text": "Python", "class": "badge-language"},
+        {"text": "React", "class": "badge-framework"},
+        {"text": "Docker", "class": "badge-tool"},
+        {"text": "Arduino", "class": "badge-hardware"}
+      ],
+      "hook": "Badges coloridos chamam atenção.",
+      "modal": {
+        "icon": "🏷️",
+        "title": "Sistema de Tags",
+        "description": "Badges categorizados ajudam a identificar rapidamente as tecnologias",
+        "badge": "Visual"
+      }
+    },
+    {
+      "type": "content",
+      "title": "Badges de Habilidades",
+      "subtitle": "Para soft skills e conceitos",
+      "backgroundImage": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1920&q=80",
+      "bullets": [
+        "resilience, architecture, fundamentals",
+        "communication, collaboration, leadership",
+        "business, delivery, operations",
+        "product, adaptation, techlead",
+        "executive, connections, transformation"
+      ],
+      "badges": [
+        {"text": "Liderança", "class": "leadership"},
+        {"text": "Comunicação", "class": "communication"},
+        {"text": "Adaptação", "class": "adaptation"}
+      ],
+      "hook": "Soft skills também merecem destaque.",
+      "modal": {
+        "icon": "💡",
+        "title": "Competências",
+        "description": "Destaque habilidades interpessoais e competências de gestão",
+        "badge": "Skills"
+      }
+    },
+    {
+      "type": "content",
+      "title": "InsightBox com Bullets",
+      "subtitle": "Caixa de insights com lista",
+      "backgroundImage": "https://images.unsplash.com/photo-1553877522-43269d4ea984?w=1920&q=80",
+      "bullets": [
+        "Aparece no lado direito",
+        "Pode ter bullets (items)",
+        "Útil para contexto extra",
+        "Opcional"
+      ],
+      "insightBox": {
+        "title": "// Exemplo com Items",
+        "items": [
+          "Item de contexto 1",
+          "Item de contexto 2",
+          "Item de contexto 3",
+          "Informações adicionais"
+        ]
+      },
+      "hook": "Contexto adicional com bullets.",
+      "modal": {
+        "icon": "💭",
+        "title": "Informações Extras",
+        "description": "InsightBox permite adicionar contexto sem sobrecarregar o conteúdo principal",
+        "badge": "Contexto"
+      }
+    },
+    {
+      "type": "content",
+      "title": "InsightBox com Texto",
+      "subtitle": "Caixa de insights com parágrafo",
+      "backgroundImage": "https://images.unsplash.com/photo-1553877522-43269d4ea984?w=1920&q=80",
+      "bullets": [
+        "Também pode ter texto corrido",
+        "Use 'text' ao invés de 'items'",
+        "Melhor para explicações longas"
+      ],
+      "insightBox": {
+        "title": "// Exemplo com Texto",
+        "text": "Este é um exemplo de InsightBox usando texto corrido. Útil quando você precisa de um parágrafo explicativo ao invés de tópicos. Pode conter várias linhas e explicações mais detalhadas."
+      },
+      "hook": "Contexto adicional com texto corrido.",
+      "modal": {
+        "icon": "📝",
+        "title": "Texto no InsightBox",
+        "description": "Use text para parágrafos e items para listas de tópicos",
+        "badge": "Flexibilidade"
+      }
+    },
+    {
+      "type": "content",
+      "title": "Modal com Texto",
+      "subtitle": "Descrição em parágrafo",
+      "backgroundImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1920&q=80",
+      "bullets": [
+        "Ícone aparece no canto inferior direito",
+        "Clique para ver detalhes",
+        "Use 'description' para texto corrido",
+        "Ideal para explicações longas"
+      ],
+      "hook": "Modal com texto explicativo.",
+      "modal": {
+        "icon": "🔧",
+        "title": "Modal com Texto",
+        "description": "Use modais para fornecer informações detalhadas sem sobrecarregar o slide principal. Ideal para explicações longas que precisam de mais contexto e detalhamento.",
+        "badge": "Interatividade"
+      }
+    },
+    {
+      "type": "content",
+      "title": "Modal com Bullets",
+      "subtitle": "Lista de tópicos no modal",
+      "backgroundImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1920&q=80",
+      "bullets": [
+        "Use 'bullets' ao invés de 'description'",
+        "Melhor para listas de itens",
+        "Formatação automática",
+        "Setas verdes como marcadores"
+      ],
+      "hook": "Modal com lista de tópicos.",
+      "modal": {
+        "icon": "📋",
+        "title": "Modal com Bullets",
+        "bullets": [
+          "Primeiro tópico importante",
+          "Segundo item da lista",
+          "Terceiro ponto relevante",
+          "Quarto item de destaque",
+          "Ideal para checklists"
+        ],
+        "badge": "Lista"
+      }
+    },
+    {
+      "type": "content",
+      "title": "Modal com Imagem",
+      "subtitle": "Imagem embutida no modal",
+      "backgroundImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1920&q=80",
+      "bullets": [
+        "Use 'image' para URL da imagem",
+        "Modal expande até 90% da tela",
+        "Adicione 'imageCaption' opcional",
+        "Perfeito para diagramas e screenshots"
+      ],
+      "hook": "Modal com imagem expandida.",
+      "modal": {
+        "icon": "🖼️",
+        "title": "Modal com Imagem",
+        "description": "Quando você precisa mostrar uma imagem grande, use o campo 'image' no modal. O modal automaticamente se expande para até 90% da tela, mantendo a responsividade.",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1920&q=80",
+        "imageCaption": "Exemplo de imagem embutida no modal - ideal para diagramas, gráficos ou screenshots",
+        "badge": "Visual"
+      }
+    },
+    {
+      "type": "tools-summary",
+      "year": "2025",
+      "title": "Tipo 3: Tools Summary",
+      "subtitle": "Grid de ferramentas e habilidades",
+      "backgroundImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1920&q=80",
+      "hook": "Perfeito para resumos visuais.",
+      "tools": [
+        {"text": "🐍 Python", "class": "fundamentals"},
+        {"text": "⚛️ React", "class": "collaboration"},
+        {"text": "🐳 Docker", "class": "product"},
+        {"text": "☁️ AWS", "class": "transformation"},
+        {"text": "🎯 Scrum", "class": "executive"},
+        {"text": "💼 Liderança", "class": "leadership"},
+        {"text": "🚀 Entrega", "class": "delivery"},
+        {"text": "🌍 Colaboração", "class": "collaboration"},
+        {"text": "📊 Análise", "class": "architecture"},
+        {"text": "🔄 Adaptação", "class": "adaptation"}
+      ],
+      "modal": {
+        "icon": "🗂️",
+        "title": "Grid de Resumo",
+        "description": "Mostre múltiplas tecnologias e habilidades em um grid organizado e visual",
+        "badge": "Apresentação"
+      }
+    },
+    {
+      "type": "content",
+      "title": "Slide com Bullets",
+      "subtitle": "Lista de tópicos (padrão)",
+      "backgroundImage": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1920&q=80",
+      "bullets": [
+        "Use 'bullets' para listas",
+        "Cada item tem uma seta verde",
+        "Animação sequencial",
+        "Formato mais comum"
+      ],
+      "hook": "Bullets para tópicos objetivos.",
+      "modal": {
+        "icon": "📝",
+        "title": "Formato Bullets",
+        "description": "Bullets são ideais para listar pontos objetivos e diretos",
+        "badge": "Lista"
+      }
+    },
+    {
+      "type": "content",
+      "title": "Slide com Texto",
+      "subtitle": "Parágrafo corrido",
+      "backgroundImage": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1920&q=80",
+      "text": "Este é um exemplo de slide usando texto corrido ao invés de bullets. Use a propriedade 'text' quando precisar de parágrafos mais longos e explicações detalhadas. Ideal para introduções, conceitos complexos ou quando bullets não forem apropriados. O texto mantém a formatação e pode ter várias linhas.",
+      "hook": "Texto corrido para explicações.",
+      "modal": {
+        "icon": "📄",
+        "title": "Formato Texto",
+        "description": "Use text quando precisar de parágrafos ao invés de tópicos",
+        "badge": "Parágrafo"
+      }
+    },
+    {
+      "type": "content",
+      "title": "BackgroundImage",
+      "subtitle": "Imagens de fundo personalizadas",
+      "backgroundImage": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1920&q=80",
+      "bullets": [
+        "Use URLs de imagens",
+        "Unsplash funciona muito bem",
+        "Filtro escuro aplicado automaticamente",
+        "Melhora legibilidade do texto"
+      ],
+      "hook": "Uma boa imagem vale mil palavras.",
+      "modal": {
+        "icon": "🖼️",
+        "title": "Imagens de Fundo",
+        "description": "Backgrounds bem escolhidos reforçam a mensagem e tornam slides mais atraentes",
+        "badge": "Design"
+      }
+    },
+    {
+      "type": "content",
+      "title": "Hook",
+      "subtitle": "A frase de impacto",
+      "backgroundImage": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1920&q=80",
+      "bullets": [
+        "Aparece na parte inferior",
+        "Estilo itálico",
+        "Aspas automáticas",
+        "Resumo do slide em uma frase"
+      ],
+      "hook": "O hook é a mensagem que fica na mente do público.",
+      "modal": {
+        "icon": "💬",
+        "title": "Frases de Impacto",
+        "description": "Hooks resumem a mensagem principal e criam conexão emocional com a audiência",
+        "badge": "Mensagem"
+      }
+    },
+    {
+      "type": "closing",
+      "title": "Tipo 4: Closing",
+      "subtitle": "Slide de encerramento",
+      "bullets": [
+        "type: 'closing'",
+        "Gradient de fundo invertido",
+        "Ícone de ferramenta gigante",
+        "Ideal para conclusões",
+        "Bullets para pontos finais"
+      ],
+      "hook": "Termine com impacto e síntese."
+    },
+    {
+      "type": "qna",
+      "title": "Tipo 5: QnA",
+      "subtitle": "Perguntas e contatos",
+      "icon": "🎤",
+      "bullets": [
+        "type: 'qna'",
+        "Ícone personalizável",
+        "Seção de contatos",
+        "Email e GitHub"
+      ],
+      "contacts": {
+        "email": "seuemail@example.com",
+        "github": "github.com/seuusuario"
+      }
+    },
+    {
+      "type": "content",
+      "title": "Flexibilidade Total",
+      "subtitle": "Bullets, Texto e Imagens",
+      "backgroundImage": "https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=1920&q=80",
+      "bullets": [
+        "Slides: bullets OU text",
+        "InsightBox: items OU text (ou ambos)",
+        "Modal: description OU bullets OU image",
+        "Escolha o formato ideal para cada situação"
+      ],
+      "insightBox": {
+        "title": "// Resumo das Opções",
+        "items": [
+          "Bullets = listas objetivas",
+          "Text = parágrafos explicativos",
+          "Items = tópicos com setas",
+          "Description = texto longo",
+          "Image = visualizações grandes"
+        ]
+      },
+      "hook": "Flexibilidade é poder escolher.",
+      "modal": {
+        "icon": "🎯",
+        "title": "Sistema Flexível",
+        "bullets": [
+          "Use bullets para tópicos rápidos",
+          "Use text para explicações",
+          "Use image para diagramas",
+          "Combine conforme necessário",
+          "Adapte ao seu conteúdo"
+        ],
+        "badge": "Versatilidade"
+      }
+    },
+    {
+      "type": "content",
+      "title": "Como Começar",
+      "subtitle": "Passo a passo prático",
+      "backgroundImage": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1920&q=80",
+      "bullets": [
+        "1. Abra slides.json no editor",
+        "2. Copie um slide existente",
+        "3. Modifique os campos",
+        "4. Salve o arquivo",
+        "5. Recarregue index.html",
+        "6. Pronto!"
+      ],
+      "hook": "Seis passos para sua apresentação.",
+      "modal": {
+        "icon": "🚀",
+        "title": "Início Rápido",
+        "description": "Comece copiando slides de exemplo e modificando. Experimente e aprenda fazendo!",
+        "badge": "Tutorial"
+      }
+    },
+    {
+      "type": "content",
+      "title": "Quando Usar Bullets",
+      "subtitle": "Ideal para listas e tópicos",
+      "backgroundImage": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=1920&q=80",
+      "bullets": [
+        "Listas de itens",
+        "Pontos objetivos",
+        "Múltiplas ideias separadas",
+        "Checklists",
+        "Features de produtos"
+      ],
+      "hook": "Bullets para objetividade.",
+      "modal": {
+        "icon": "✓",
+        "title": "Use Bullets Quando",
+        "bullets": [
+          "Cada item é independente",
+          "Informação pode ser escaneada",
+          "Lista de benefícios ou features",
+          "Passos de um processo",
+          "Comparações lado a lado"
+        ],
+        "badge": "Quando Usar"
+      }
+    },
+    {
+      "type": "content",
+      "title": "Quando Usar Texto",
+      "subtitle": "Ideal para narrativas e contexto",
+      "backgroundImage": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=1920&q=80",
+      "text": "Use texto corrido quando precisar contar uma história, explicar um conceito complexo, ou quando os bullets quebrariam o fluxo da narrativa. Texto é perfeito para introduções, conclusões, citações longas, ou qualquer situação onde o contexto e a conexão entre ideias sejam mais importantes que pontos isolados.",
+      "hook": "Texto para narrativas e profundidade.",
+      "modal": {
+        "icon": "📖",
+        "title": "Use Texto Quando",
+        "bullets": [
+          "Contar uma história",
+          "Explicar conceitos complexos",
+          "Manter fluxo narrativo",
+          "Citações ou depoimentos",
+          "Contexto é mais importante que pontos"
+        ],
+        "badge": "Quando Usar"
+      }
+    },
+    {
+      "type": "content",
+      "title": "Dicas de Ouro",
+      "subtitle": "Boas práticas",
+      "backgroundImage": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=1920&q=80",
+      "bullets": [
+        "Mantenha bullets concisos",
+        "Use imagens relevantes",
+        "Escolha badges apropriados",
+        "Hooks devem ser memoráveis",
+        "Teste em diferentes tamanhos de tela",
+        "Use modais para detalhes"
+      ],
+      "hook": "Simplicidade é sofisticação.",
+      "modal": {
+        "icon": "⭐",
+        "title": "Qualidade",
+        "description": "Menos é mais. Foque na mensagem principal e use recursos visuais para reforçar, não distrair",
+        "badge": "Excelência"
+      }
+    },
+    {
+      "type": "content",
+      "title": "Navegação",
+      "subtitle": "Controles durante a apresentação",
+      "backgroundImage": "https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=1920&q=80",
+      "bullets": [
+        "Setas ou Espaço: avançar/voltar",
+        "Home: primeiro slide",
+        "End: último slide",
+        "Esc: fechar modal",
+        "Clique no canivete: abrir modal",
+        "Timer automático no canto"
+      ],
+      "hook": "Controles intuitivos para apresentações fluidas.",
+      "modal": {
+        "icon": "🎮",
+        "title": "Controles",
+        "description": "Sistema completo de navegação por teclado e mouse para apresentações profissionais",
+        "badge": "UX"
+      }
+    },
+    {
+      "type": "closing",
+      "title": "Você está pronto!",
+      "subtitle": "Crie apresentações incríveis",
+      "bullets": [
+        "JSON é simples e poderoso",
+        "5 tipos de slides diferentes",
+        "Sistema visual completo",
+        "Totalmente customizável"
+      ],
+      "hook": "Agora é com você. Crie, experimente e apresente!"
+    },
+    {
+      "type": "qna",
+      "title": "Dúvidas?",
+      "subtitle": "Explore e experimente",
+      "icon": "💡",
+      "bullets": [
+        "Veja o README.md para referência completa",
+        "Copie slides-apresentacao-meetup-codecon.json como exemplo"
+      ],
+      "contacts": {
+        "email": "eusou@oalexandre.com.br",
+        "github": "github.com/oalexandre"
+      }
+    }
+  ]
+}
