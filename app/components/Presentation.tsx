@@ -1,15 +1,19 @@
 'use client';
 
 import { useEffect, useState, useRef } from 'react';
+import { usePathname } from 'next/navigation';
 import Image from 'next/image';
 import { SlidesData } from '../types/slides';
+import PresentationSelector from './PresentationSelector';
 import './presentation.css';
 
 interface PresentationProps {
   initialData: SlidesData;
+  slug?: string;
 }
 
 export default function Presentation({ initialData }: PresentationProps) {
+  const pathname = usePathname();
   const [slidesData, setSlidesData] = useState<SlidesData>(initialData);
   const [currentSlide, setCurrentSlide] = useState(0);
   const [startTime, setStartTime] = useState<number | null>(null);
@@ -19,6 +23,7 @@ export default function Presentation({ initialData }: PresentationProps) {
   const [jsonError, setJsonError] = useState('');
   const [showToolModal, setShowToolModal] = useState(false);
   const slideContainerRef = useRef<HTMLDivElement>(null);
+  const isNavigatingRef = useRef(false);
 
   const totalSlides = slidesData.slides.length;
 
@@ -27,6 +32,55 @@ export default function Presentation({ initialData }: PresentationProps) {
       document.title = initialData.presentation.title;
     }
   }, [initialData]);
+
+  // Atualizar URL quando o slide mudar
+  useEffect(() => {
+    if (isNavigatingRef.current) {
+      isNavigatingRef.current = false;
+      return;
+    }
+
+    const hash = `#slide-${currentSlide + 1}`;
+    if (window.location.hash !== hash) {
+      window.history.pushState({ slide: currentSlide }, '', `${pathname}${hash}`);
+    }
+  }, [currentSlide, pathname]);
+
+  // Detectar navegação do navegador (back/forward)
+  useEffect(() => {
+    const handlePopState = () => {
+      const hash = window.location.hash;
+      const match = hash.match(/#slide-(\d+)/);
+
+      if (match) {
+        const slideNumber = parseInt(match[1]) - 1;
+        if (slideNumber >= 0 && slideNumber < totalSlides) {
+          isNavigatingRef.current = true;
+          setCurrentSlide(slideNumber);
+          scrollToSlide(slideNumber);
+        }
+      } else {
+        isNavigatingRef.current = true;
+        setCurrentSlide(0);
+        scrollToSlide(0);
+      }
+    };
+
+    window.addEventListener('popstate', handlePopState);
+
+    // Verificar hash inicial
+    const hash = window.location.hash;
+    const match = hash.match(/#slide-(\d+)/);
+    if (match) {
+      const slideNumber = parseInt(match[1]) - 1;
+      if (slideNumber >= 0 && slideNumber < totalSlides) {
+        setCurrentSlide(slideNumber);
+        setTimeout(() => scrollToSlide(slideNumber), 100);
+      }
+    }
+
+    return () => window.removeEventListener('popstate', handlePopState);
+  }, [totalSlides]);
 
   useEffect(() => {
     if (startTime) {
@@ -98,43 +152,68 @@ export default function Presentation({ initialData }: PresentationProps) {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (!startTime) return;
 
-      switch(e.key) {
-        case 'ArrowDown':
-        case 'ArrowRight':
-        case ' ':
+      // Proteção contra extensões do Safari
+      try {
+        // Compatibilidade Safari: usar e.key e e.code
+        const key = e.key;
+        const code = e.code;
+
+        // Próximo slide
+        if (key === 'ArrowDown' || key === 'ArrowRight' || key === ' ' || code === 'Space') {
           e.preventDefault();
+          e.stopPropagation();
           if (currentSlide < totalSlides - 1) {
             setCurrentSlide(currentSlide + 1);
             scrollToSlide(currentSlide + 1);
           }
-          break;
-        case 'ArrowUp':
-        case 'ArrowLeft':
+          return;
+        }
+
+        // Slide anterior
+        if (key === 'ArrowUp' || key === 'ArrowLeft') {
           e.preventDefault();
+          e.stopPropagation();
           if (currentSlide > 0) {
             setCurrentSlide(currentSlide - 1);
             scrollToSlide(currentSlide - 1);
           }
-          break;
-        case 'Home':
+          return;
+        }
+
+        // Primeiro slide
+        if (key === 'Home') {
           e.preventDefault();
+          e.stopPropagation();
           setCurrentSlide(0);
           scrollToSlide(0);
-          break;
-        case 'End':
+          return;
+        }
+
+        // Último slide
+        if (key === 'End') {
           e.preventDefault();
+          e.stopPropagation();
           setCurrentSlide(totalSlides - 1);
           scrollToSlide(totalSlides - 1);
-          break;
-        case 'Escape':
+          return;
+        }
+
+        // Fechar modais
+        if (key === 'Escape') {
+          e.stopPropagation();
           if (showToolModal) setShowToolModal(false);
           if (showJsonEditor) setShowJsonEditor(false);
-          break;
+          return;
+        }
+      } catch (error) {
+        // Ignora erros de extensões do Safari
+        console.warn('Keyboard event error (likely Safari extension):', error);
       }
     };
 
-    window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
+    // Usar capture true para pegar o evento antes das extensões
+    window.addEventListener('keydown', handleKeyDown, true);
+    return () => window.removeEventListener('keydown', handleKeyDown, true);
   }, [currentSlide, totalSlides, startTime, showToolModal, showJsonEditor]);
 
   const openJsonEditor = () => {
@@ -177,6 +256,9 @@ export default function Presentation({ initialData }: PresentationProps) {
 
   return (
     <>
+      {/* Presentation Selector */}
+      <PresentationSelector currentSlide={currentSlide} />
+
       {/* Controls */}
       <div className={`presentation-controls ${startTime ? 'active' : ''}`}>
         <div className="timer">{timer}</div>

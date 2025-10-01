@@ -1,0 +1,496 @@
+{
+  "presentation": {
+    "title": "Bugando a Carreira",
+    "author": "Alexandre Klostermann",
+    "authorPosition": "CTO @ Alva Personal Care",
+    "name": "Bugando a Carreira - Meetup CodeCon",
+    "date": "2025-09-29",
+    "location": "Joinville/SC - Meetup CodeCon"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Bugando a Carreira",
+      "subtitle": "Dev > Empreendedor > Gestor",
+      "hook": "A saga do canivete suíço",
+      "author": "Alexandre Klostermann | CTO @ Alva Personal Care"
+    },
+    {
+      "type": "content",
+      "year": "2000",
+      "title": "Mudança de Ambiente",
+      "subtitle": "O primeiro refactor da minha vida",
+      "backgroundImage": "https://images.unsplash.com/photo-1489533119213-66a5cd877091?w=1920&q=80",
+      "bullets": [
+        "Saída de ambiente tóxico",
+        "Decisão de buscar novo começo",
+        "Coragem para mudar contexto"
+      ],
+      "hook": "Meu primeiro refactor de vida: quando o ambiente não compila, a gente muda o contexto.",
+      "badges": [],
+      "modal": {
+        "icon": "🔄",
+        "title": "Coragem para mudar",
+        "description": "Identificar ambientes tóxicos e ter coragem para sair",
+        "badge": "Resiliência"
+      }
+    },
+    {
+      "type": "content",
+      "year": "2001",
+      "title": "Escola Técnica Tupi",
+      "subtitle": "Curiosidade Multidisciplinar",
+      "backgroundImage": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1920&q=80",
+      "bullets": [
+        "Ingresso no técnico",
+        "Turma nova, sem tribos",
+        "Mecânica, automação, telecom"
+      ],
+      "hook": "Foi meu primeiro import de bibliotecas: cada área era um pacote novo.",
+      "badges": [],
+      "modal": {
+        "icon": "🔧",
+        "title": "Visão multidisciplinar",
+        "description": "Entender diferentes \"linguagens\" de engenharia. Base para integrar sistemas complexos no futuro",
+        "badge": "Arquitetura"
+      }
+    },
+    {
+      "type": "content",
+      "year": "2003",
+      "title": "Escolha e Despertar",
+      "subtitle": "Amor pelo código que controla o mundo físico",
+      "backgroundImage": "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=1920&q=80",
+      "bullets": [
+        "Escolha por Eletrônica",
+        "Assembler para PIC",
+        "CLP e supervisórios"
+      ],
+      "hook": "Ali começou meu amor pelo software: controlar o mundo físico com linhas de código.",
+      "badges": [
+        {"text": "PIC16F877A", "class": "badge-hardware"},
+        {"text": "MPLAB", "class": "badge-tool"},
+        {"text": "Ladder", "class": "badge-language"},
+        {"text": "Elipse SCADA", "class": "badge-platform"}
+      ],
+      "modal": {
+        "icon": "⚡",
+        "title": "Programação low-level",
+        "description": "Entendimento profundo de hardware/software. Base sólida para IoT e sistemas embarcados",
+        "badge": "Fundamentos"
+      }
+    },
+    {
+      "type": "content",
+      "year": "2004",
+      "title": "Formatura e Estágio",
+      "subtitle": "Clareza de propósito",
+      "backgroundImage": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=1920&q=80",
+      "bullets": [
+        "Formado em eletrônica",
+        "Engenharia Elétrica (UDESC)",
+        "Estágio frustrante em manutenção"
+      ],
+      "hook": "Percebi que não queria consertar, e sim criar — projetar soluções, não trocar peças.",
+      "badges": [],
+      "modal": {
+        "icon": "🎯",
+        "title": "Clareza de propósito",
+        "description": "Saber o que NÃO quero é tão importante quanto saber o que quero. Diferença crucial entre manutenção e criação",
+        "badge": "Direcionamento"
+      }
+    },
+    {
+      "type": "content",
+      "year": "2005",
+      "title": "Aulas e Software Livre",
+      "subtitle": "Didática e comunidade",
+      "backgroundImage": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=1920&q=80",
+      "bullets": [
+        "Laboratorista e professor",
+        "Migração para Sistemas",
+        "Comunidade Linux e Python"
+      ],
+      "hook": "Ensinar e participar de comunidades foi meu primeiro code review coletivo.",
+      "badges": [],
+      "modal": {
+        "icon": "👥",
+        "title": "Didática e networking",
+        "description": "Ensinar força compreensão profunda. Comunidade como code review constante. Primeiras conexões profissionais",
+        "badge": "Comunicação"
+      }
+    },
+    {
+      "type": "content",
+      "yearRange": {"start": "2006", "end": "2008"},
+      "title": "Comunidade Python",
+      "subtitle": "Rede de contatos e colaboração global",
+      "backgroundImage": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?w=1920&q=80",
+      "bullets": [
+        "Faculdade Molda",
+        "Tradução Django PT-BR",
+        "PyCon Brasil em Joinville",
+        "Desafio Nokia, FISL",
+        "Dorneles, Érico, Ramalho"
+      ],
+      "hook": "Open source é trabalhar em um repositório global com infinitas branches.",
+      "badges": [
+        {"text": "Django 0.96", "class": "badge-framework"},
+        {"text": "Python 2.4", "class": "badge-language"},
+        {"text": "SVN", "class": "badge-tool"},
+        {"text": "Django Brasil", "class": "badge-platform"}
+      ],
+      "modal": {
+        "icon": "🌐",
+        "title": "Mentalidade open source",
+        "description": "Contribuição global desde o Brasil. Networking que dura até hoje. Visibilidade na comunidade",
+        "badge": "Colaboração"
+      }
+    },
+    {
+      "type": "content",
+      "year": "2008",
+      "title": "Professor de Informática",
+      "subtitle": "Prototipagem e resiliência",
+      "backgroundImage": "https://images.unsplash.com/photo-1580894908361-967195033215?w=1920&q=80",
+      "bullets": [
+        "Trabalho Experimental",
+        "Guerra de robôs",
+        "Treinamento Intelbras",
+        "Alunos criando protótipos",
+        "Primeira demissão"
+      ],
+      "hook": "Foi como ver commits em tempo real, ideias se transformando em código.",
+      "badges": [],
+      "modal": {
+        "icon": "🛡️",
+        "title": "Mentoria e resiliência",
+        "description": "Gestão de múltiplos projetos simultâneos. Aprender que nem tudo está no nosso controle. Resiliência profissional",
+        "badge": "Liderança"
+      }
+    },
+    {
+      "type": "content",
+      "year": "2009",
+      "title": "Nasce a Imotion",
+      "subtitle": "MVP em produção",
+      "backgroundImage": "https://images.unsplash.com/photo-1535320903710-d993d3d77d29?w=1920&q=80",
+      "bullets": [
+        "Fundação da empresa",
+        "Síndrome do impostor",
+        "Deploy no dia zero"
+      ],
+      "hook": "Fundar empresa é criar um MVP e dar git push origin main no primeiro dia.",
+      "badges": [],
+      "modal": {
+        "icon": "🚀",
+        "title": "Empreendedorismo real",
+        "description": "Gestão de risco na prática. Responsabilidade total pelo código. Autoconfiança forçada",
+        "badge": "Negócios"
+      }
+    },
+    {
+      "type": "content",
+      "yearRange": {"start": "2010", "end": "2014"},
+      "title": "Grandes Projetos",
+      "subtitle": "Nasce o arquiteto de soluções",
+      "backgroundImage": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1920&q=80",
+      "bullets": [
+        "Site venda de carros",
+        "TÜV: VMDK para gigante",
+        "Primeiro projeto > 80K",
+        "DDoS, segurança, uptime"
+      ],
+      "hook": "Cliente grande ≠ conhecimento técnico. Aprendi a entregar soluções, não tecnologia.",
+      "badges": [
+        {"text": "Python 2.7", "class": "badge-language"},
+        {"text": "Django 1.4", "class": "badge-framework"},
+        {"text": "MySQL", "class": "badge-database"},
+        {"text": "jQuery", "class": "badge-framework"},
+        {"text": "CSS", "class": "badge-tool"},
+        {"text": "VPS", "class": "badge-platform"}
+      ],
+      "modal": {
+        "icon": "🏗️",
+        "title": "Arquitetura de soluções",
+        "description": "Transformar requisitos em entregas. Negociação com C-level. Gestão de expectativas",
+        "badge": "Entrega"
+      }
+    },
+    {
+      "type": "content",
+      "year": "2015",
+      "title": "Clover Pub",
+      "subtitle": "Gestão e experiência do usuário",
+      "backgroundImage": "https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=1920&q=80",
+      "bullets": [
+        "Planejamento do zero",
+        "Contato com clientes",
+        "Equipe diversa"
+      ],
+      "hook": "Abrir um pub é projetar um sistema distribuído: processos, fluxos, monitoramento.",
+      "badges": [],
+      "modal": {
+        "icon": "👨‍💼",
+        "title": "Gestão operacional completa",
+        "description": "Experiência do usuário em tempo real. Liderança de equipe diversa. Resiliência emocional",
+        "badge": "Operações"
+      }
+    },
+    {
+      "type": "content",
+      "year": "2016",
+      "title": "PenseLab",
+      "subtitle": "Produto digital e escalabilidade",
+      "backgroundImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1920&q=80",
+      "bullets": [
+        "Imotion vira PenseLab",
+        "Foco em SaaS",
+        "Mídias sociais"
+      ],
+      "hook": "Produto digital exige escalabilidade e UX — não é só backend.",
+      "badges": [],
+      "modal": {
+        "icon": "📱",
+        "title": "Produto vs. Projeto + Desapego",
+        "description": "Mentalidade SaaS e escalabilidade. Saber quando pivotar. Coragem para fechar branches",
+        "badge": "Produto"
+      }
+    },
+    {
+      "type": "content",
+      "year": "2019",
+      "title": "Reavaliação",
+      "subtitle": "Saber encerrar branches",
+      "backgroundImage": "https://images.unsplash.com/photo-1505682634904-d7c8d95cdc50?w=1920&q=80",
+      "bullets": [
+        "PenseLab esfria",
+        "Ideia da Imaculada",
+        "Momento de pivotar"
+      ],
+      "hook": "Saber quando encerrar um branch é tão importante quanto iniciar.",
+      "badges": [],
+      "modal": {
+        "icon": "🌊",
+        "title": "Gestão de crise e adaptação",
+        "description": "Trabalho remoto forçado. Automação de processos. Resiliência extrema. Gestão de múltiplos contextos",
+        "badge": "Adaptação"
+      }
+    },
+    {
+      "type": "content",
+      "year": "2020",
+      "title": "Pandemia e Aceleração",
+      "subtitle": "Stress test em produção",
+      "backgroundImage": "https://images.unsplash.com/photo-1584483766114-2cea6facdf57?w=1920&q=80",
+      "bullets": [
+        "Imaculada (cachaça)",
+        "Projetos acelerados",
+        "Felipe e renascimento Aupi",
+        "Venda do pub"
+      ],
+      "hook": "A pandemia foi um stress test: precisei escalar rápido e reescrever processos.",
+      "badges": [],
+      "modal": {
+        "icon": "🌊",
+        "title": "Gestão de crise e adaptação",
+        "description": "Trabalho remoto forçado. Automação de processos. Resiliência extrema. Gestão de múltiplos contextos",
+        "badge": "Adaptação"
+      }
+    },
+    {
+      "type": "content",
+      "yearRange": {"start": "2021", "end": "2023"},
+      "title": "Consolidação Aupi",
+      "subtitle": "Liderança técnica e grandes entregas",
+      "backgroundImage": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1920&q=80",
+      "bullets": [
+        "Diagnóstico por imagem via Browser",
+        "Sistema em Access + SQL Server de 20 anos",
+        "Sistema de Apoio de Ensino",
+        "Sistema de Seguradora Mobile",
+        "Desafio de time Júnior"
+      ],
+      "hook": "Cliente quer solução, não tecnologia. Experiência ensina a traduzir.",
+      "badges": [
+        {"text": "VB6", "class": "badge-legacy"},
+        {"text": "SQL 2008", "class": "badge-legacy"},
+        {"text": "Access", "class": "badge-legacy"},
+        {"text": "Win7", "class": "badge-legacy"},
+        {"text": "Webcam Virtual", "class": "badge-tool"}
+      ],
+      "insightBox": {
+        "title": "// Experiências aplicadas",
+        "items": [
+          "Pub: gerir equipe diversa",
+          "Eletrônica: entender hardware médico",
+          "VPS/Linux: infra local limitada",
+          "Empreendedor: cliente não sabe pedir"
+        ]
+      },
+      "modal": {
+        "icon": "🎭",
+        "title": "Liderança técnica completa",
+        "description": "Decisão: refactor vs. rewrite. Mentoria de júniors. Arquitetura com restrições. Ser o orquestrador",
+        "badge": "Tech Lead"
+      }
+    },
+    {
+      "type": "content",
+      "year": "2024",
+      "title": "Transição - Fase 1",
+      "subtitle": "Networking de 12 anos fazendo sentido",
+      "backgroundImage": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1920&q=80",
+      "bullets": [
+        "Projeto monitoramento Senai",
+        "Microcontrolador na veia",
+        "Projeto consultoria Alva",
+        "Feira, mudança estratégia"
+      ],
+      "hook": "Networking de 2006 rendeu projetos em 2024. Investimento de longo prazo.",
+      "badges": [
+        {"text": "Microcontrolador", "class": "badge-hardware"},
+        {"text": "SENAI", "class": "badge-platform"},
+        {"text": "Consultoria", "class": "badge-tool"},
+        {"text": "Alva", "class": "badge-platform"}
+      ],
+      "modal": {
+        "icon": "🌐",
+        "title": "Networking de longo prazo",
+        "description": "Networking de 2006 rendeu projetos em 2024. Aqui o networking fez sentido 12 anos depois. Investimento de longo prazo que colhe frutos quando menos espera",
+        "badge": "Conexões"
+      }
+    },
+    {
+      "type": "content",
+      "year": "2024",
+      "title": "Transição - Fase 2",
+      "subtitle": "O maior merge request da carreira",
+      "backgroundImage": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1920&q=80",
+      "bullets": [
+        "Venda da Aupi",
+        "CTO Alva Personal Care",
+        "Criar área de tech",
+        "Integrações complexas"
+      ],
+      "hook": "Foi meu maior merge request: unir mindset empreendedor ao de líder técnico.",
+      "badges": [
+        {"text": "Shopify", "class": "badge-platform"},
+        {"text": "Omie", "class": "badge-platform"},
+        {"text": "Bling", "class": "badge-platform"},
+        {"text": "N8N", "class": "badge-tool"},
+        {"text": "ERP 2026", "class": "badge-framework"}
+      ],
+      "modal": {
+        "icon": "👑",
+        "title": "Liderança executiva",
+        "description": "Transformação digital real. Política corporativa. ROI de tecnologia. Visão estratégica",
+        "badge": "Executivo"
+      }
+    },
+    {
+      "type": "content",
+      "year": "2024",
+      "title": "Liderança Executiva",
+      "subtitle": "Transformação digital completa",
+      "backgroundImage": "https://images.unsplash.com/photo-1553877522-43269d4ea984?w=1920&q=80",
+      "bullets": [
+        "Missão: implantar ERP até 2026",
+        "Lean team, fat delivery",
+        "ROI de tecnologia",
+        "Visão estratégica"
+      ],
+      "hook": "Transformação digital real exige visão técnica e estratégica combinadas.",
+      "badges": [],
+      "modal": {
+        "icon": "👑",
+        "title": "Liderança executiva",
+        "description": "Transformação digital real. Política corporativa. ROI de tecnologia. Visão estratégica",
+        "badge": "Executivo"
+      }
+    },
+    {
+      "type": "tools-summary",
+      "year": "2025",
+      "title": "Hoje",
+      "subtitle": "Canivete suiço ainda incompleto, mas já tem 25 anos de ferramentas",
+      "backgroundImage": "https://images.unsplash.com/photo-1553877522-43269d4ea984?w=1920&q=80",
+      "hook": "Cada ferramenta foi essencial em algum momento. O canivete está completo.",
+      "tools": [
+        {"text": "🔄 Coragem para mudar", "class": "resilience"},
+        {"text": "🏗️ Visão multidisciplinar", "class": "architecture"},
+        {"text": "⚙️ Programação low-level", "class": "fundamentals"},
+        {"text": "🎯 Clareza de propósito", "class": "direction"},
+        {"text": "📚 Didática e networking", "class": "communication"},
+        {"text": "🌍 Mentalidade open source", "class": "collaboration"},
+        {"text": "🎓 Mentoria e resiliência", "class": "leadership"},
+        {"text": "🚀 Empreendedorismo", "class": "business"},
+        {"text": "🏛️ Arquitetura de soluções", "class": "delivery"},
+        {"text": "⚡ Gestão operacional", "class": "operations"},
+        {"text": "💡 Produto vs. Projeto", "class": "product"},
+        {"text": "🌊 Gestão de crise", "class": "adaptation"},
+        {"text": "👥 Liderança técnica", "class": "techlead"},
+        {"text": "💼 Liderança executiva", "class": "executive"},
+        {"text": "🤝 Networking longo prazo", "class": "connections"},
+        {"text": "🔮 Transformação digital", "class": "transformation"},
+        {"text": "✨ Síntese completa", "class": "integration"},
+        {"text": "🐍 Python", "class": "fundamentals"},
+        {"text": "🎸 Django", "class": "collaboration"},
+        {"text": "🐘 PHP", "class": "product"},
+        {"text": "🖥️ C++", "class": "delivery"},
+        {"text": "🔌 Arduino", "class": "techlead"},
+        {"text": "⚡ Eletrônica", "class": "adaptation"},
+        {"text": "⚙️ Mecânica", "class": "architecture"},
+        {"text": "🎨 Impressão 3D", "class": "business"},
+        {"text": "📡 IoT", "class": "connections"},
+        {"text": "☁️ Google Cloud", "class": "executive"},
+        {"text": "🚀 AWS", "class": "transformation"},
+        {"text": "🐧 Linux / win / macos", "class": "operations"},
+        {"text": "📱 Mobile", "class": "leadership"},
+        {"text": "🗄️ MySQL", "class": "resilience"},
+        {"text": "🐘 PostgreSQL", "class": "product"},
+        {"text": "🔧 Docker", "class": "collaboration"},
+        {"text": "📊 Git", "class": "fundamentals"},
+        {"text": "🏗️ REST APIs", "class": "delivery"},
+        {"text": "🤖 Automação", "class": "adaptation"},
+        {"text": "💼 ERP (Omie)", "class": "business"},
+        {"text": "🛒 Shopify", "class": "architecture"},
+        {"text": "🔄 N8N", "class": "techlead"},
+        {"text": "🎛️ CLP/PLC", "class": "direction"},
+        {"text": "🌐 JavaScript", "class": "integration"},
+        {"text": "📝 TypeScript", "class": "resilience"},
+        {"text": "🎯 Scrum", "class": "executive"}
+      ],
+      "modal": {
+        "icon": "🧠",
+        "title": "Síntese de tudo",
+        "description": "Ontem usei conhecimento de 2003. CLP ajuda integração. Pub ensinou UX. Open source, colaboração remota",
+        "badge": "Integração"
+      }
+    },
+    {
+      "type": "closing",
+      "title": "Branches, Commits e Rollbacks",
+      "subtitle": "O Canivete Suíço da Carreira",
+      "bullets": [
+        "Cada experiência = nova ferramenta",
+        "Pensamento dev = resolver qualquer problema",
+        "Senioridade = saber que o canivete está completo (DEPENNNNNDE)"
+      ],
+      "hook": "Carreira é um repositório cheio de branches. Qual ferramenta você adiciona hoje?"
+    },
+    {
+      "type": "qna",
+      "title": "Q&A",
+      "subtitle": "Vamos debugar suas dúvidas",
+      "icon": "🎤",
+      "bullets": [
+        "Perguntas técnicas"
+      ],
+      "contacts": {
+        "email": "eusou@oalexandre.com.br",
+        "github": "github.com/oalexandre"
+      }
+    }
+  ]
+}

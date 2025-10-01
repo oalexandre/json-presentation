@@ -31,6 +31,118 @@ body {
     overflow-x: hidden;
 }
 
+/* Presentation Selector - Top Left Corner */
+.presentation-selector-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1001;
+    width: 80px;
+    height: 80px;
+}
+
+.presentation-selector-trigger {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.presentation-selector-trigger.visible {
+    opacity: 1;
+}
+
+.presentation-selector-button {
+    background: rgba(57, 255, 20, 0.1);
+    border: 2px solid rgba(57, 255, 20, 0.5);
+    color: #39ff14;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.presentation-selector-button:hover {
+    background: rgba(57, 255, 20, 0.2);
+    border-color: #39ff14;
+    transform: scale(1.05);
+}
+
+.presentation-selector-menu {
+    position: absolute;
+    top: 80px;
+    left: 20px;
+    background: rgba(13, 17, 23, 0.95);
+    border: 1px solid rgba(57, 255, 20, 0.3);
+    border-radius: 12px;
+    padding: 10px;
+    backdrop-filter: blur(20px);
+    min-width: 320px;
+    max-width: 400px;
+    max-height: 500px;
+    overflow-y: auto;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.presentation-selector-header {
+    padding: 10px 15px;
+    border-bottom: 1px solid rgba(57, 255, 20, 0.2);
+    margin-bottom: 10px;
+}
+
+.presentation-selector-header h3 {
+    color: #39ff14;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.presentation-selector-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.presentation-selector-item {
+    background: rgba(57, 255, 20, 0.05);
+    border: 1px solid rgba(57, 255, 20, 0.2);
+    border-radius: 8px;
+    padding: 12px 15px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: left;
+    color: #ffffff;
+}
+
+.presentation-selector-item:hover {
+    background: rgba(57, 255, 20, 0.15);
+    border-color: rgba(57, 255, 20, 0.5);
+    transform: translateX(5px);
+}
+
+.presentation-item-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 4px;
+}
+
+.presentation-item-date {
+    font-size: 12px;
+    color: #39ff14;
+    margin-bottom: 2px;
+}
+
+.presentation-item-location {
+    font-size: 12px;
+    color: #8b949e;
+}
+
 /* Timer e contador de slides */
 .presentation-controls {
     position: fixed;

@@ -2,7 +2,10 @@
   "presentation": {
     "title": "Como Criar Apresentações com JSON",
     "author": "Tutorial Interativo",
-    "authorPosition": "Sistema de Slides Dinâmicos"
+    "authorPosition": "Sistema de Slides Dinâmicos",
+    "name": "Tutorial - Como Usar o Sistema",
+    "date": "2024-01-01",
+    "location": "Apresentação Padrão"
   },
   "slides": [
     {

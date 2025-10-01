@@ -2,6 +2,9 @@ export interface Presentation {
   title: string;
   author: string;
   authorPosition?: string;
+  name?: string;           // Nome da apresentação para o menu
+  date?: string;           // Data da apresentação
+  location?: string;       // Local onde foi apresentada
 }
 
 export interface Badge {
